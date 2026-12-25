@@ -1,0 +1,12 @@
+{
+  "name": "lab2-programming-unit-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторная работа 2: основы программирования и Unit-тесты",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/demo.js",
+    "test": "node --test"
+  }
+}
